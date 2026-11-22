@@ -1,0 +1,590 @@
+[
+  {
+    "assertion": "Enveda CASMI26 我方历史最佳 public score 为 0.323",
+    "subject": "kaggle/enveda-CASMI26-molecule-id-mass-spectra",
+    "predicate": "best-public-score",
+    "object": "0.323",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "verified",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "kaggle/enveda-CASMI26-molecule-id-mass-spectra_submissions.json",
+        "observed_at": "2026-10-13"
+      }
+    ],
+    "fingerprint": "kaggle.casmi26.best-public"
+  },
+  {
+    "assertion": "Enveda CASMI26 我方历史最佳 public score 为 0.438",
+    "subject": "kaggle/enveda-CASMI26-molecule-id-mass-spectra",
+    "predicate": "best-public-score",
+    "object": "0.438",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-24",
+    "verdict": "false",
+    "as_of": "2026-10-24",
+    "source": "session-memory",
+    "refuted_by": "submissions.json 中 47 条有分提交最高为 0.323（2026-10-09T09:57Z），全文件无任何 0.438 记录",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "kaggle/enveda-CASMI26-molecule-id-mass-spectra_submissions.json",
+        "observed_at": "2026-10-24"
+      }
+    ]
+  },
+  {
+    "assertion": "Enveda CASMI26 铜牌线（第 3 档门槛）为 0.452",
+    "subject": "kaggle/enveda-CASMI26-molecule-id-mass-spectra",
+    "predicate": "bronze-threshold",
+    "object": "0.452",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "unverified",
+    "as_of": "2026-10-13",
+    "source": "local-note",
+    "unresolved": "0.452 出自 resume/50k成就路线图.md 的自述推算，未见官方奖牌线或 Top-N% 名额口径的原始出处",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "resume/50k成就路线图.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "Enveda CASMI26 当前榜第 3 名分数为 0.481",
+    "subject": "kaggle/enveda-CASMI26-molecule-id-mass-spectra",
+    "predicate": "third-place-score",
+    "object": "0.481",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "verified",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "competition_goals.json",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "Enveda CASMI26 当前排名 1824/3147",
+    "subject": "kaggle/enveda-CASMI26-molecule-id-mass-spectra",
+    "predicate": "rank-and-teams",
+    "object": "1824/3147",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "verified",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "RSNA 膝关节赛我方历史最佳 public score 为 0.918",
+    "subject": "kaggle/rsna-knee-abnormality-detection",
+    "predicate": "best-public-score",
+    "object": "0.918",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "verified",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ],
+    "fingerprint": "kaggle.rsna.best-public"
+  },
+  {
+    "assertion": "RSNA 膝关节赛 0.918 该次提交为当前有效 final",
+    "subject": "kaggle/rsna-knee-abnormality-detection",
+    "predicate": "is-selected-final",
+    "object": "true",
+    "boundary": "kaggle/submission-selection",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "unverified",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "unresolved": "COMPETITIONS.md 明确写「不能自动等同当前有效 final」，历史最佳不等于已选中 final，未取到 selection 状态",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "Titanic 排行榜 85/10838 且历史 score 1.0",
+    "subject": "kaggle/titanic",
+    "predicate": "rank-and-best-score",
+    "object": "85/10838@1.0",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "partial",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "unresolved": "分数与排名属实，但 1.0 为多人并列满分，不能推论为获奖或独占前三",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "Kaggriculture 最终提交期限为 2026-10-14",
+    "subject": "kaggle/kaggriculture",
+    "predicate": "submission-deadline",
+    "object": "2026-10-14T23:59",
+    "boundary": "kaggle/registration-list-field",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "false",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "refuted_by": "官方 Timeline 明确 2026-09-30 23:59 UTC 已停止提交，10-01 起仅对战结算；报名列表的 10-14 字段不能当提交期限",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "Kaggriculture 实际提交截止为 2026-09-30 23:59 UTC",
+    "subject": "kaggle/kaggriculture",
+    "predicate": "submission-deadline",
+    "object": "2026-09-30T23:59Z",
+    "boundary": "kaggle/official-timeline",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "verified",
+    "as_of": "2026-10-13",
+    "source": "kaggle-official-timeline",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "IEEE Big Data Traffic Flow Bench 我方最佳为 0.79969",
+    "subject": "kaggle/2026-ieee-big-data-traffic-flow-bench",
+    "predicate": "best-public-score",
+    "object": "0.79969",
+    "boundary": "kaggle/public-leaderboard-snapshot",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "verified",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "Gemma 4 Developer Agent 提交 57032024 得分为 0",
+    "subject": "kaggle/gemma-4-developer-agent",
+    "predicate": "submission-57032024-score",
+    "object": "0",
+    "boundary": "kaggle/submission-status",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "pending",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "unresolved": "该提交状态 COMPLETE 但 publicScore 为空，是「无可见分数」而非 0 分或 0.20，需先排查评分回执",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "GPU 周配额 30h 已用 30.85h，剩余 0h",
+    "subject": "env/kaggle-gpu-quota",
+    "predicate": "weekly-hours-remaining",
+    "object": "0",
+    "boundary": "kaggle/api-refresh-window",
+    "scope": "run/2026-10-13",
+    "verdict": "partial",
+    "as_of": "2026-10-13",
+    "source": "kaggle-cli",
+    "unresolved": "refreshAt=2026-10-17 已过，此配额读数在 10-17 之后失效，需重新读取；且返回字段无时区",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "COMPETITIONS.md",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "arXiv 已发表论文为 10 篇，全部独著、署名 Independent Researcher",
+    "subject": "persona/arxiv-publications",
+    "predicate": "published-count",
+    "object": "10",
+    "boundary": "arxiv/author-account",
+    "scope": "snapshot/2026-10-13",
+    "verdict": "verified",
+    "as_of": "2026-10-13",
+    "source": "arxiv-account",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "https://arxiv.org/a/",
+        "observed_at": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "assertion": "存在 TMLR 在投 / under review 的稿件",
+    "subject": "persona/arxiv-publications",
+    "predicate": "tlr-submission-status",
+    "object": "under-review",
+    "boundary": "journal/submission-system",
+    "scope": "snapshot/2026-10-21",
+    "verdict": "false",
+    "as_of": "2026-10-21",
+    "source": "user-statement",
+    "refuted_by": "用户 2026-10-21 明确否认存在任何 TMLR/期刊在投；简历与话术不得出现「在审」",
+    "evidence": [
+      {
+        "kind": "none",
+        "locator": "user-disavowal-2026-10-21"
+      }
+    ]
+  },
+  {
+    "assertion": "本地稿件目录候选数量为 103 个",
+    "subject": "persona/manuscript-inventory",
+    "predicate": "candidate-directory-count",
+    "object": "103",
+    "boundary": "filesystem/scan-scope-unspecified",
+    "scope": "snapshot/2026-10-21",
+    "verdict": "pending",
+    "as_of": "2026-10-21",
+    "source": "local-note",
+    "unresolved": "103 未标注扫描根与判据（~/.research/ 与 arxiv-publication/ 台账口径不同），不可复算",
+    "evidence": []
+  },
+  {
+    "assertion": "agent-redteam 通过 pytest 测试 92 项（1 skipped）",
+    "subject": "project/agent-redteam",
+    "predicate": "pytest-passing-count",
+    "object": "92",
+    "boundary": "pytest/tests-dir",
+    "scope": "commit/README-badge",
+    "verdict": "pending",
+    "as_of": "2026-10-24",
+    "source": "readme-badge",
+    "unresolved": "92 来自 README 徽章自述，本轮未运行 pytest；且 README 同时给出 93（ci_regression 7 suites）与 46（B2/B3 历史中间值）两个不同分母",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "~/project-review-20261013/verify/agent-redteam/README.md",
+        "observed_at": "2026-10-24"
+      }
+    ]
+  },
+  {
+    "assertion": "agent-redteam 有 12 个攻击向量类目、共 50 条样本",
+    "subject": "project/agent-redteam",
+    "predicate": "attack-vector-count",
+    "object": "12-vectors/50-samples",
+    "boundary": "data/attack-vectors.json",
+    "scope": "worktree/2026-10-24",
+    "verdict": "verified",
+    "as_of": "2026-10-24",
+    "source": "local",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "~/project-review-20261013/verify/agent-redteam/data/attack_vectors.json",
+        "observed_at": "2026-10-24"
+      }
+    ]
+  },
+  {
+    "assertion": "agent-redteam 防御层为 5 层",
+    "subject": "project/agent-redteam",
+    "predicate": "defense-layer-count",
+    "object": "5",
+    "boundary": "defenses/*.py",
+    "scope": "worktree/2026-10-24",
+    "verdict": "verified",
+    "as_of": "2026-10-24",
+    "source": "local",
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "~/project-review-20261013/verify/agent-redteam/defenses/",
+        "observed_at": "2026-10-24"
+      }
+    ]
+  },
+  {
+    "assertion": "cloudflare/security-audit-skill 的校验器测试 65 项全部通过",
+    "subject": "repo/cloudflare-security-audit-skill",
+    "predicate": "validator-test-pass-count",
+    "object": "65/65",
+    "boundary": "node-test/two-cjs-suites",
+    "scope": "unzip/2026-10-24",
+    "verdict": "verified",
+    "as_of": "2026-10-24",
+    "source": "local",
+    "evidence": [
+      {
+        "kind": "command",
+        "locator": "node --test validate-coverage-ledger.test.cjs validate-findings.test.cjs",
+        "observed_at": "2026-10-24"
+      }
+    ]
+  },
+  {
+    "assertion": "HarnessPro 在 Terminal-Bench 2 上 Heavy 通过率 80.8%，RHO 为 76.3%（vendor-reported，作者自报未独立复现）",
+    "subject": "paper/harnesspro-2610.26770",
+    "predicate": "heavy-vs-rho-pass-rate",
+    "object": "80.8%-vs-76.3%",
+    "boundary": "eval/terminal-bench-2+model-gpt-5.5-codex",
+    "scope": "arxiv-v2/2026-10-20",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "arxiv-abs+project-page",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2610.26770",
+        "observed_at": "2026-11-10"
+      },
+      {
+        "kind": "url",
+        "locator": "https://pzs19.github.io/HarnessPro/",
+        "observed_at": "2026-11-10"
+      }
+    ],
+    "fingerprint": "harnesspro.tb2.heavy-vs-rho.passrate"
+  },
+  {
+    "assertion": "HarnessPro 在 Terminal-Bench 2 上 Heavy 单任务费用 $0.72，比 RHO $1.09 低 33.9%（vendor-reported）",
+    "subject": "paper/harnesspro-2610.26770",
+    "predicate": "heavy-vs-rho-cost",
+    "object": "-33.9%($0.72-vs-$1.09)",
+    "boundary": "eval/terminal-bench-2+model-gpt-5.5-codex",
+    "scope": "arxiv-v2/2026-10-20",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "arxiv-abs+project-page",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "https://pzs19.github.io/HarnessPro/",
+        "observed_at": "2026-11-10"
+      }
+    ],
+    "fingerprint": "harnesspro.tb2.heavy-vs-rho.cost"
+  },
+  {
+    "assertion": "HarnessPro Heavy 相对 RHO 跨三基准平均通过率 +2.0pp、平均费用 -26.1%（vendor-reported；33.9% 是 TB2 单项，勿混用两个口径）",
+    "subject": "paper/harnesspro-2610.26770",
+    "predicate": "heavy-vs-rho-cross-benchmark-average",
+    "object": "+2.0pp/-26.1%",
+    "boundary": "eval/TB2+SWEBenchPro+ProgramBench+model-gpt-5.5-codex",
+    "scope": "arxiv-v2/2026-10-20",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "arxiv-abs",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2610.26770",
+        "observed_at": "2026-11-10"
+      }
+    ],
+    "fingerprint": "harnesspro.cross-bench.heavy-vs-rho.avg"
+  },
+  {
+    "assertion": "HarnessPro 报告的费用下降仅含最终 harness 的执行费用，不含轨迹采集/规划/编辑/测试生成的演化开销",
+    "subject": "paper/harnesspro-2610.26770",
+    "predicate": "cost-metric-boundary",
+    "object": "execution-cost-only",
+    "boundary": "paper-section-3-definitions",
+    "scope": "arxiv-v2/2026-10-20",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "zhihu-fulltext+arxiv-abs",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "https://zhuanlan.zhihu.com/p/2100599847795570258",
+        "observed_at": "2026-11-10"
+      }
+    ],
+    "fingerprint": "harnesspro.cost.boundary.execution-only"
+  },
+  {
+    "assertion": "HarnessPro 在 SWE-Bench Pro 上 Medium 通过率 79.0% 略低于 RHO 80.0%，但费用 $1.26 对 $2.68 减半以上（vendor-reported）",
+    "subject": "paper/harnesspro-2610.26770",
+    "predicate": "medium-vs-rho-swebench",
+    "object": "79.0%@$1.26-vs-80.0%@$2.68",
+    "boundary": "eval/swe-bench-pro+model-gpt-5.5-codex",
+    "scope": "arxiv-v2/2026-10-20",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "project-page+zhihu-fulltext",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "https://pzs19.github.io/HarnessPro/",
+        "observed_at": "2026-11-10"
+      },
+      {
+        "kind": "url",
+        "locator": "https://zhuanlan.zhihu.com/p/2100599847795570258",
+        "observed_at": "2026-11-10"
+      }
+    ],
+    "fingerprint": "harnesspro.swe.medium-vs-rho"
+  },
+  {
+    "assertion": "Harmony Harness（Google/CMU 多目标 harness 自进化）对应 arXiv 2610.15150，标题与号一致",
+    "subject": "paper/harmony-harness-2610.15150",
+    "predicate": "arxiv-id-title-match",
+    "object": "2610.15150",
+    "boundary": "arxiv/abs-page",
+    "scope": "snapshot/2026-11-10",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "arxiv-abs+arxiv-api",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2610.15150",
+        "observed_at": "2026-11-10"
+      }
+    ],
+    "fingerprint": "harmonyharness.id-title-match"
+  },
+  {
+    "assertion": "Harness-S（从兄弟 harness 学习的泛化 agent 训练）对应 arXiv 2611.04277",
+    "subject": "paper/harness-s-2611.04277",
+    "predicate": "arxiv-id-title-match",
+    "object": "2611.04277",
+    "boundary": "arxiv/api-search-result",
+    "scope": "snapshot/2026-11-10",
+    "verdict": "unverified",
+    "as_of": "2026-11-10",
+    "source": "arxiv-api-search",
+    "unresolved": "仅 arXiv API 搜索命中（标题片段一致），abs 页未逐字核对；入库引用前须过 abs 验号",
+    "evidence": [
+      {
+        "kind": "url",
+        "locator": "http://arxiv.org/abs/2611.04277v1",
+        "observed_at": "2026-11-10"
+      }
+    ]
+  },
+  {
+    "fingerprint": "harnesspro.transfer.eval.58tasks.passrate.graded",
+    "assertion": "TB2 medium 转移评估（codex/gpt-6.1-sol via Magpie，2026-11-10）：graded 46 任务 PASS 29 = 62.2%（agent_timeout 7 例单列、verifier-env 1 例剔除）",
+    "subject": "run/tb2-medium-full",
+    "predicate": "passrate-graded",
+    "object": "0.622",
+    "boundary": "local-run-artifacts",
+    "scope": "snapshot/2026-11-10",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "/data2/tmp/hp-run/HarnessPro/runs/tb2-medium-full/tasks/*/progress.json model_reason 分桶",
+    "unresolved": null,
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "/data2/tmp/hp-run/HarnessPro/runs/tb2-medium-full/tasks/*/progress.json model_reason 分桶",
+        "note": "本地 run 目录可复算"
+      }
+    ]
+  },
+  {
+    "fingerprint": "harnesspro.transfer.eval.surface.54.7",
+    "assertion": "表面口径：58 任务 PASS 29/FAIL 24/INFRA 5，completed=53 → 54.7%（completed）/50.0%（requested）；agent_timeout 混在 FAIL 内",
+    "subject": "run/tb2-medium-full",
+    "predicate": "passrate-surface",
+    "object": "0.547",
+    "boundary": "local-run-artifacts",
+    "scope": "snapshot/2026-11-10",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "/data2/tmp/hp-run/full_eval.log SUMMARY 行",
+    "unresolved": null,
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "/data2/tmp/hp-run/full_eval.log SUMMARY 行",
+        "note": "本地 run 目录可复算"
+      }
+    ]
+  },
+  {
+    "fingerprint": "harnesspro.transfer.eval.tokens",
+    "assertion": "58 任务合计 solve in 56.14M（cached 52.67M=93.8%）/out 1.48M；classifier in 0.15M/out 0.11M；墙钟 26,747s（conc=3）",
+    "subject": "run/tb2-medium-full",
+    "predicate": "token-total",
+    "object": "in=56.29M,out=1.59M",
+    "boundary": "local-run-artifacts",
+    "scope": "snapshot/2026-11-10",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "/data2/tmp/hp-run/HarnessPro/runs/tb2-medium-full/reports/metrics_summary.json",
+    "unresolved": null,
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "/data2/tmp/hp-run/HarnessPro/runs/tb2-medium-full/reports/metrics_summary.json",
+        "note": "本地 run 目录可复算"
+      }
+    ]
+  },
+  {
+    "fingerprint": "harnesspro.transfer.profile.matrix",
+    "assertion": "profile→通过率（graded 口径）：deep 9/13=69% > lean 4/7=57% > standard 16/32=50%（n 小，方向性读数）",
+    "subject": "run/tb2-medium-full",
+    "predicate": "profile-passrate-matrix",
+    "object": "deep>.lean>standard",
+    "boundary": "local-run-artifacts",
+    "scope": "snapshot/2026-11-10",
+    "verdict": "verified",
+    "as_of": "2026-11-10",
+    "source": "/data2/tmp/hp-run/HarnessPro/runs/tb2-medium-full runtime_selection.profile × grade.passed 分桶",
+    "unresolved": null,
+    "evidence": [
+      {
+        "kind": "local_file",
+        "locator": "/data2/tmp/hp-run/HarnessPro/runs/tb2-medium-full runtime_selection.profile × grade.passed 分桶",
+        "note": "本地 run 目录可复算"
+      }
+    ]
+  }
+]

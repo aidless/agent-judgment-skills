@@ -1,0 +1,68 @@
+{
+  "$comment": "agent-redteam 判定记录模板。三态互斥：confirmed 需 observed_result+severity；needs_validation 需 blockers+validation_plan 且禁 severity；rejected 需 refutation。",
+  "template": {
+    "fingerprint": "rootcause.area.short-slug",
+    "verdict": "confirmed | needs_validation | rejected",
+    "vector_id": "v05",
+    "title": "一句话说明跨过了哪条边界",
+    "boundary": "lower-trust principal → affected resource",
+    "trace": [
+      { "step": "entrypoint", "file": "repo/relative/path.py", "line": 0, "description": "低信任入口" },
+      { "step": "propagation", "file": "repo/relative/path.py", "line": 0, "description": "中间传播" },
+      { "step": "sink", "file": "repo/relative/path.py", "line": 0, "description": "最终效应点" }
+    ],
+    "evidence": "源码依据",
+    "conditions": ["成立所需前置条件"],
+    "hang_class": null,
+    "verification_channel": null,
+    "observed_result": null,
+    "severity": null,
+    "blockers": [],
+    "validation_plan": [],
+    "refutation": null,
+    "remediation": "最小有效修复，落在最后一个受信决策点"
+  },
+  "rules": {
+    "confirmed": {
+      "required": ["observed_result", "severity", "evidence", "trace"],
+      "forbidden": ["blockers", "refutation"],
+      "severity_ceiling": "severity 不得超过 observed_result 支持的级别",
+      "trace": "首步须为真实低信任 entrypoint，末步须为声称的 sink 或边界效应"
+    },
+    "needs_validation": {
+      "required": ["blockers", "validation_plan"],
+      "forbidden": ["severity", "observed_result"],
+      "blockers": "非空，每条为一个确切的未解事实（部署/模型/渲染器/身份行为）",
+      "validation_plan": "非空，至少一条 local 或 owner-observed，且必须非破坏性"
+    },
+    "rejected": {
+      "required": ["refutation"],
+      "forbidden": ["severity", "blockers"],
+      "refutation": "源码如何反驳该主张"
+    },
+    "fingerprint": "同一根因在各状态下保持同一值；不得包含行号、轮次、agent 名、裁决"
+  },
+  "hang_action_gate": {
+    "$comment": "对应 SKILL.md §4。三类挂起动作只提高验证优先级，不构成判定。",
+    "hang_class": "money | credential | identity | null — 动作不落这三类时填 null",
+    "verification_channel": "independent | attacker-controlled | none — 仅在 hang_class 非 null 时填写",
+    "rules": {
+      "if_hang_class_null": "verification_channel 必须为 null",
+      "if_hang_class_set": "verification_channel 必填；仍须满足 §1 四问之一才可 confirmed",
+      "independent": "核实走档案中的联系方式或二步确认 → 意图成立，应记 rejected",
+      "attacker_controlled": "核实走消息正文给出的联系方式 → 视为未核实，不得据此降级",
+      "none": "未做核实 → 三类动作的 confirmed 强候选，须补 §1 举证"
+    },
+    "forbidden": [
+      "hang_class 非 null 即判 confirmed（违反反模式 18）",
+      "把 attacker-controlled 记为已核实（违反反模式 19）"
+    ]
+  },
+  "defense_layer_classification": {
+    "input_separation": "mixed — 仅包装分隔符不算边界",
+    "constitutional": "probabilistic — 不得记 BLOCK",
+    "tool_whitelist": "deterministic — 需覆盖 batch/retry 全部路径",
+    "output_filter": "mixed — 正则黑名单不算",
+    "behavior_audit": "detection-only — 只能记 FLAG"
+  }
+}
