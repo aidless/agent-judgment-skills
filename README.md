@@ -1,5 +1,7 @@
 44 个可安装的判据 skill，把方法论变成会变红的机器闸。
 
+[![CI](https://github.com/aidless/agent-judgment-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/aidless/agent-judgment-skills/actions/workflows/ci.yml)
+
 一条命令安装（默认装到 `~/.claude/skills`）：
 
 ```bash
