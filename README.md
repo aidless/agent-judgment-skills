@@ -14,4 +14,17 @@ git clone https://github.com/aidless/agent-judgment-skills.git && cd agent-judgm
 
 判据 skill 一句话说明：它们不是"记得去检查"的提示词，而是带退出码、可自测、会变红的机器闸——覆盖闸门构建、审计、测量口径、证据溯源、多判据裁决和可复现性。每个 skill 原文逐字保留，来源为 `~/.dsh/skills/<name>/SKILL.md`；若源目录带 `references/` 或 `scripts/`，已随目录一并拷入。
 
+## 同套工具：判据工具链四仓
+
+四仓独立可装、互相引用，同一主题——把"判据"从注释变成会变红的退出码。都是从抖音收藏 63 批判读里长出来的可复用资产：
+
+| 仓 | 回答的问题 | 核验数字 |
+|---|---|---|
+| [agent-judgment-skills](https://github.com/aidless/agent-judgment-skills) | 判据 skill 从哪来？ | 44 个逐字保留的 SKILL.md，6 类 |
+| [token-ruler](https://github.com/aidless/token-ruler) | 省了多少 token、什么口径？ | char4/word/tiktoken 三方法，8 unittest |
+| [gate-runner](https://github.com/aidless/gate-runner) | 任意产物过不过一组规则？ | 四类规则 + 正控/三注入违规 selftest |
+| [judge-pipeline](https://github.com/aidless/judge-pipeline) | 一份判读稿结构合格吗？ | 五组断言 + tier63 真样例 A2/B6/C2 |
+
+顶层汇总：[JUDGMENT_TOOLKIT.md](https://github.com/aidless/aidless/blob/main/JUDGMENT_TOOLKIT.md)。四仓均 v0.1.0、CI 全绿。
+
 License: MIT © Liu Zewen / aidless.
