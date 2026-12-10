@@ -1,4 +1,8 @@
+# agent-judgment-skills
+
 44 个可安装的判据 skill，把方法论变成会变红的机器闸。
+
+> **English TL;DR**: 44 installable judgment skills for Claude Code, packaged as a marketplace plugin. Each skill turns a methodology (gate building, audits, measurement rulings, provenance checks, adjudication, reproducibility) into a machine gate with exit codes and a runnable self-test.
 
 [![CI](https://github.com/aidless/agent-judgment-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/aidless/agent-judgment-skills/actions/workflows/ci.yml)
 
@@ -26,7 +30,7 @@ git clone https://github.com/aidless/agent-judgment-skills.git && cd agent-judgm
 
 安装脚本支持 `--dry-run`（只打印、不写文件）与 `--target DIR`（默认 `~/.claude/skills`），重复执行是幂等的。自检：`bash tests/selftest.sh`，结果见 [TESTING.md](TESTING.md)。
 
-判据 skill 一句话说明：它们不是"记得去检查"的提示词，而是带退出码、可自测、会变红的机器闸——覆盖闸门构建、审计、测量口径、证据溯源、多判据裁决和可复现性。每个 skill 原文逐字保留，来源为 `~/.dsh/skills/<name>/SKILL.md`；若源目录带 `references/` 或 `scripts/`，已随目录一并拷入。
+判据 skill 一句话说明：它们不是"记得去检查"的提示词，而是带退出码、可自测、会变红的机器闸——覆盖闸门构建、审计、测量口径、证据溯源、多判据裁决和可复现性。每个 skill 为收集时从 `~/.dsh/skills/<name>/SKILL.md` 逐字拷贝的快照（源目录此后可能继续演化，本仓以收集时的字节为准）；若源目录带 `references/` 或 `scripts/`，已随目录一并拷入。
 
 ## 同套工具：判据工具链四仓
 
