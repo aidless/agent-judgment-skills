@@ -1,0 +1,30 @@
+{
+  "name": "aidless-judgment-skills",
+  "owner": {
+    "name": "aidless"
+  },
+  "metadata": {
+    "description": "Installable judgment skills for Claude Code: 44 skills that turn methodology into gates with exit codes - gate building, audits, measurement rulings, evidence provenance, multi-criterion adjudication, and reproducibility.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-judgment-skills",
+      "source": "./",
+      "description": "44 installable judgment skills: methodology turned into machine gates with exit codes (gate building, audits, measurement, provenance, adjudication, reproducibility). Each skill is a self-contained SKILL.md with a runnable self-test.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "developer-tools",
+      "keywords": [
+        "claude-code",
+        "skills",
+        "gates",
+        "verification",
+        "audits",
+        "measurement",
+        "provenance",
+        "agent-eval"
+      ]
+    }
+  ]
+}
