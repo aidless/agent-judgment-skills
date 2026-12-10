@@ -89,6 +89,63 @@ else
 fi
 
 rm -rf "$TMP"
+
+# 5. Claude Code marketplace packaging (the plugin-shaped install path)
+set +e
+python3 - "$ROOT" <<'PY'
+import json, os, re, sys
+root = sys.argv[1]
+errors = []
+mp_path = os.path.join(root, ".claude-plugin", "marketplace.json")
+pl_path = os.path.join(root, ".claude-plugin", "plugin.json")
+try:
+    mp = json.load(open(mp_path, encoding="utf-8"))
+    pl = json.load(open(pl_path, encoding="utf-8"))
+except Exception as exc:  # noqa: BLE001
+    print(f"[5] marketplace/plugin json unreadable: {exc}")
+    sys.exit(1)
+for field in ("name", "owner", "plugins"):
+    if field not in mp:
+        errors.append(f"marketplace.json missing top-level field: {field}")
+entries = mp.get("plugins") or []
+if len(entries) != 1:
+    errors.append(f"expected exactly 1 plugin entry, found {len(entries)}")
+else:
+    entry = entries[0]
+    if entry.get("name") != pl.get("name"):
+        errors.append(f"entry name {entry.get('name')!r} != plugin.json name {pl.get('name')!r}")
+    src = entry.get("source", "")
+    if ".." in src.split("/"):
+        errors.append(f"plugin source must not contain '..': {src!r}")
+    src_dir = os.path.normpath(os.path.join(root, src))
+    skills_dir = os.path.join(src_dir, "skills")
+    if not os.path.isdir(skills_dir):
+        errors.append(f"plugin source {src!r} has no skills/ directory at {skills_dir}")
+    else:
+        dirs = sorted(d for d in os.listdir(skills_dir)
+                      if os.path.isfile(os.path.join(skills_dir, d, "SKILL.md")))
+        for d in dirs:
+            text = open(os.path.join(skills_dir, d, "SKILL.md"),
+                        encoding="utf-8", errors="replace").read()
+            m = re.match(r"^---\s*\n(.*?)\n---", text, re.S)
+            nm = re.search(r"^name:\s*(\S+)", m.group(1), re.M) if m else None
+            if not nm or nm.group(1).strip("\"'") != d:
+                errors.append(f"{d}: frontmatter name != directory name")
+        desc = entry.get("description", "") + pl.get("description", "")
+        if str(len(dirs)) not in desc:
+            errors.append(f"plugin descriptions do not mention the skill count {len(dirs)}")
+print(f"[5] marketplace checked: {len(entries)} plugin(s), {errors and len(errors) or 0} error(s)")
+for e in errors:
+    print("      " + e)
+sys.exit(1 if errors else 0)
+PY
+MP_RC=$?
+set -e
+if [ "$MP_RC" -eq 0 ]; then
+  ok "marketplace.json + plugin.json consistent (names match, source valid, count stated)"
+else
+  bad "marketplace packaging validation failed"
+fi
 if [ "$FAIL" -eq 0 ]; then
   echo '=== SELFTEST RESULT: ALL PASS ==='
   exit 0
