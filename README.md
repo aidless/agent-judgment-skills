@@ -2,6 +2,20 @@
 
 [![CI](https://github.com/aidless/agent-judgment-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/aidless/agent-judgment-skills/actions/workflows/ci.yml)
 
+## Install via the Claude Code marketplace (recommended)
+
+```bash
+claude plugin marketplace add aidless/agent-judgment-skills
+claude plugin install agent-judgment-skills@aidless-judgment-skills
+```
+
+Or inside a Claude Code session: `/plugin marketplace add aidless/agent-judgment-skills`,
+then `/plugin install agent-judgment-skills@aidless-judgment-skills`.
+The 44 skills then load as `/agent-judgment-skills:<skill-name>` (e.g. `/agent-judgment-skills:verification-gate`).
+The marketplace packaging itself is gated by `tests/selftest.sh` section 5 (names match, source valid, skill count stated).
+
+## 直接安装到 skills 目录（不走市场）
+
 一条命令安装（默认装到 `~/.claude/skills`）：
 
 ```bash
